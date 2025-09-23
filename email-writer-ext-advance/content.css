@@ -1,0 +1,33 @@
+/* Tone Selector Styles - Using Gmail's native button styling with stable layout */
+.tone-selector-container {
+    display: inline-flex !important;
+    align-items: center;
+    white-space: nowrap;
+    margin-right: 0px;
+}
+
+/* Additional refinements for tone selector elements */
+.tone-selector {
+    min-width: 100px !important;
+    max-width: 120px !important;
+    flex-shrink: 0 !important;
+}
+
+.custom-tone-input {
+    flex-shrink: 0 !important;
+    box-sizing: border-box !important;
+}
+
+/* Ensure proper alignment and prevent layout shifts */
+.tone-selector-container .T-I {
+    margin-right: 0px !important;
+    margin-left: 4px !important;
+}
+
+/* AI Button stability */
+.ai-reply-button {
+    min-width: 80px !important;
+    text-align: center !important;
+    flex-shrink: 0 !important;
+    margin-left: 0px !important;
+}

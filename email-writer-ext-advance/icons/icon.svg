@@ -1,0 +1,27 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4285f4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#34a853;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#gradient)" stroke="#1a73e8" stroke-width="2"/>
+  
+  <!-- Email icon -->
+  <rect x="24" y="44" width="80" height="56" rx="8" fill="white" stroke="none"/>
+  <rect x="28" y="48" width="72" height="48" rx="4" fill="none" stroke="#1a73e8" stroke-width="2"/>
+  
+  <!-- Email flap -->
+  <path d="M28 48 L64 72 L100 48" stroke="#1a73e8" stroke-width="2" fill="none"/>
+  
+  <!-- AI sparkles -->
+  <circle cx="45" cy="35" r="2" fill="white"/>
+  <circle cx="83" cy="35" r="2" fill="white"/>
+  <circle cx="45" cy="105" r="2" fill="white"/>
+  <circle cx="83" cy="105" r="2" fill="white"/>
+  
+  <!-- Plus sign for AI enhancement -->
+  <path d="M108 45 L108 55 M103 50 L113 50" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</svg>
